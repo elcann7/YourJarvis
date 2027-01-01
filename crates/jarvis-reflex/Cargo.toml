@@ -1,0 +1,10 @@
+[package]
+name = "jarvis-reflex"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+jarvis-input.workspace = true
+jarvis-vision.workspace = true
+tracing.workspace = true

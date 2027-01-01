@@ -1,0 +1,24 @@
+[package]
+name = "jarvis-agent"
+version.workspace = true
+edition.workspace = true
+
+[dependencies]
+anyhow.workspace = true
+base64.workspace = true
+futures-util.workspace = true
+jarvis-core.workspace = true
+jarvis-decisions.workspace = true
+jarvis-input.workspace = true
+jarvis-reflex.workspace = true
+jarvis-uia.workspace = true
+jarvis-vision.workspace = true
+jarvis-voice.workspace = true
+parking_lot.workspace = true
+reqwest.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+tokio.workspace = true
+tokio-tungstenite.workspace = true
+tracing.workspace = true
+windows.workspace = true

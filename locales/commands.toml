@@ -1,0 +1,40 @@
+# YourJarvis Multilingual Instant Reflex Table (0ms, 0 tokens)
+# Add any language here without touching Rust source code.
+
+[stop]
+phrases = [
+    # English
+    "stop", "cancel", "abort", "stop now", "stop it", "stop that", "cancel that",
+    # Azerbaijani
+    "dayan", "dayandır", "dayandir", "saxla", "ləğv et", "legv et", "dur", "besdir", "bəsdir",
+    # Turkish
+    "dur", "durdur", "iptal", "iptal et", "vazgeç", "vazgec", "bırak", "birak",
+    # Russian
+    "стоп", "отмена", "останови", "остановись", "хватит",
+    # German / Spanish / French
+    "stopp", "abbrechen", "para", "cancelar", "arrête", "annuler"
+]
+
+[hold]
+phrases = [
+    "wait", "hold on", "pause", "actually",
+    "gözlə", "gozle", "bir dəqiqə", "bir deqiqe", "pauza",
+    "bekle", "dur bir saniye", "duraklat",
+    "подожди", "пауза"
+]
+
+[confirm_yes]
+phrases = [
+    "yes", "yeah", "yep", "confirm", "do it", "go ahead",
+    "bəli", "beli", "hə", "he", "təsdiq", "tesdiq", "et", "davam et",
+    "evet", "tamam", "onayla",
+    "да", "подтвердить"
+]
+
+[confirm_no]
+phrases = [
+    "no", "nope", "deny", "don't",
+    "xeyr", "yox", "etmə", "etme", "imtina",
+    "hayır", "hayir", "yapma",
+    "нет", "отклонить"
+]
